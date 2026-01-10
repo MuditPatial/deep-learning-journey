@@ -1,4 +1,5 @@
-![MLP Decision Boundary](../assets/cd mlp_circle_tanh.png)
+![MLP Decision Boundary](../assets/mlp_circle_tanh.png)
+
 
 # MLP and Decision Boundaries (TensorFlow Playground)
 
